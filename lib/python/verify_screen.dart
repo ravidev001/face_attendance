@@ -8,9 +8,9 @@ import 'package:image_picker/image_picker.dart';
 import 'package:google_mlkit_face_detection/google_mlkit_face_detection.dart';
 import 'result_screen.dart';
 
-// const String baseUrl = "http://172.17.0.62/api";
+const String baseUrl = "http://172.17.0.62/api";
 
-const String baseUrl = "http://10.0.2.2:8000/api";
+// const String baseUrl = "http://10.0.2.2:8000/api";
 
 class VerifyScreen extends StatefulWidget {
   const VerifyScreen({super.key});

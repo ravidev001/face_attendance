@@ -26,6 +26,7 @@
 // ignore_for_file: unused_import
 
 import 'package:flutter/material.dart';
+import 'package:test_app/python/InternetIpDetails.dart';
 import 'package:test_app/python/livecapture_Screen.dart';
 import 'package:test_app/python/register_screen.dart';
 import 'package:test_app/python/verify_screen.dart';
@@ -86,6 +87,7 @@ class HomeScreen extends StatelessWidget {
               const SizedBox(height: 40),
               ElevatedButton(
                 style: ElevatedButton.styleFrom(
+                  
                   backgroundColor: Colors.green,
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(15),
@@ -103,6 +105,34 @@ class HomeScreen extends StatelessWidget {
                 },
                 child: const Text(
                   "Verify User",
+                  style: TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.white,
+                  ),
+                ),
+              ),
+               const SizedBox(height: 40),
+              ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  
+                  backgroundColor: Colors.green,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(15),
+                  ),
+                  elevation: 5,
+                ),
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) =>  NetworkDetailsScreen(),
+                      // VerifyScreen()
+                    ),
+                  );
+                },
+                child: const Text(
+                  "Get Internet Details",
                   style: TextStyle(
                     fontSize: 18,
                     fontWeight: FontWeight.bold,

@@ -10,8 +10,8 @@ import 'package:test_app/python/result_screen.dart';
 // Make sure this import matches your file structure
 // import 'result_screen.dart';
 
-// const String baseUrl = "http://172.17.0.62/api";
-const String baseUrl = "http://10.0.2.2:8000/api";
+const String baseUrl = "http://172.17.0.62/api";
+// const String baseUrl = "http://10.0.2.2:8000/api";
 
 class LiveBlinkCaptureScreen extends StatefulWidget {
   const LiveBlinkCaptureScreen({super.key});

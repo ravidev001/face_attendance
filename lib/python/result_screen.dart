@@ -1,5 +1,6 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
+import 'package:test_app/python/InternetIpDetails.dart';
 
 class ResultScreen extends StatelessWidget {
   final Map<String, dynamic> result;
@@ -37,8 +38,8 @@ class ResultScreen extends StatelessWidget {
               if (matched) ...[
                 const Text("Registered Image"),
                 Image.network(
-                  // "http://172.17.0.62/${result['user']['image_path']}",
-                  "http://10.0.2.2:8000/${result['user']['image_path']}",
+                  "http://172.17.0.62/${result['user']['image_path']}",
+                  // "http://10.0.2.2:8000/${result['user']['image_path']}",
                   height: 200,
                 ),
                 const SizedBox(height: 10),
@@ -52,6 +53,36 @@ class ResultScreen extends StatelessWidget {
                   "Email: ${result['user']['email']}",
                   style: TextStyle(fontSize: 24),
                 ),
+
+
+                  const SizedBox(height: 40),
+              ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  
+                  backgroundColor: Colors.green,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(15),
+                  ),
+                  elevation: 5,
+                ),
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) =>  NetworkDetailsScreen(),
+                      // VerifyScreen()
+                    ),
+                  );
+                },
+                child: const Text(
+                  "Get Internet Details",
+                  style: TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.white,
+                  ),
+                ),
+              ),
 
                 // const SizedBox(height: 10),
                 // Text(
